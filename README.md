@@ -1,18 +1,20 @@
 # 河南民歌旋律基因编码与掩码扩散项目（全流程完成）
 
-小组期中研究课题：**3 旋律的扰动与重建**  
-技术路线：**河南民歌 `2/4` 子集 + 十六分音符时间网格（每小节 8 步，`L = 64`） + 掩码扩散模型（Masked Diffusion）**
+小组研究课题：**3 旋律的扰动与重建**  
+技术路线：**河南民歌 `2/4` 子集 + 十六分音符时间网格（每小节 8 步，`L = 64`） + 掩码扩散模型（Masked Diffusion）**  
+研究报告正文：**[研究报告 PDF (`docs/research_report.pdf`)](docs/research_report.pdf)** ｜ **[研究报告 Markdown (`docs/research_report.md`)](docs/research_report.md)** ｜ **[Word 版 (`docs/research_report.docx`)](docs/research_report.docx)**
 
 ---
 
-## 给小组成员：一键下载与试用模型
+## 给小组成员与审阅老师：一键查看报告与试听模型
 
-1. **直接下载整套仓库、已训模型与阶段五实验图表/音频包**：
-   - 点击直接下载压缩包：[henan-melody-diffusion-main.zip](https://github.com/LA-ao1/henan-melody-diffusion/archive/refs/heads/main.zip)
-   - 或命令行克隆：
+1. **直接查看研究报告与补充实验结果**：
+   - 完整研究报告：[docs/research_report.pdf](docs/research_report.pdf)（或在线浏览 [docs/research_report.md](docs/research_report.md)）
+   - 补充实验脚本与量化结果：[melody_diffusion/analyze_paper.py](melody_diffusion/analyze_paper.py) ｜ [results/paper_supplements/](results/paper_supplements/)
+   - 仓库克隆：
      ```bash
-     git clone https://github.com/LA-ao1/henan-melody-diffusion.git
-     cd henan-melody-diffusion
+     git clone https://github.com/LA-ao1/music-math-henan-melody-report.git
+     cd music-math-henan-melody-report
      ```
 2. **在浏览器直接看“全流程交互式图解与试听”**：
    - 解压后双击打开 [docs/pipeline_explorer.html](docs/pipeline_explorer.html) 即可在浏览器直观查看 **阶段一 ~ 阶段四 每一步在做什么**，并直接试听原曲、掩码破坏与模型生成/重建旋律。
